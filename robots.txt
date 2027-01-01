@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dealradarlive.com/sitemap.xml
+Sitemap: https://dealradarlive.com/oem-error-engine/sitemap.xml
+Sitemap: https://dealradarlive.com/amazon-deal-hunter/sitemap.xml
+Sitemap: https://dealradarlive.com/filter-charger-finder/sitemap.xml
